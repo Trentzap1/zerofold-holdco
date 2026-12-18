@@ -1,8 +1,8 @@
-# ZeroFold HoldCo
+# ZeroFold Pty Ltd (`zerofold.com.au`)
 
-Deep-Tech AI Infrastructure Laboratory & Intellectual Property Holding Entity.
+Australian Deep-Tech Holding Company &amp; R&amp;D Laboratory incubating mathematical model-compression and edge-inference operating companies.
 
-* **Domain:** [zerofold.com.au](https://zerofold.com.au)
-* **Flagship Asset:** [qtensor.com.au](https://qtensor.com.au)
-* **Corporate Development:** investors@zerofold.com.au
-* **Legal & MNDA:** legal@zerofold.com.au
+* **HoldCo Portal:** [zerofold.com.au](https://zerofold.com.au)
+* **Operating Subsidiary:** [QTensor](https://qtensor.com.au) ([Hugging Face](https://huggingface.co/Qtensor))
+* **Investor &amp; Strategic Inquiries:** `investors@zerofold.com.au`
+* **Commercial Compression &amp; Pilots:** `consult@qtensor.com.au`
